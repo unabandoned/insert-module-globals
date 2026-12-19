@@ -2,6 +2,13 @@
 All notable changes to this project will be documented in this file.
 This project adheres to [Semantic Versioning](http://semver.org/).
 
+## [7.3.4](https://github.com/unabandoned/insert-module-globals/compare/insert-module-globals-v7.3.3...insert-module-globals-v7.3.4) (2026-12-19)
+
+
+### Bug Fixes
+
+* **deps:** update dependency acorn to v8.19.2 ([#67](https://github.com/unabandoned/insert-module-globals/issues/67)) ([47dd6c0](https://github.com/unabandoned/insert-module-globals/commit/47dd6c0cffc917482cda9c2cd928d6364f497de8))
+
 ## [7.3.3](https://github.com/unabandoned/insert-module-globals/compare/insert-module-globals-v7.3.2...insert-module-globals-v7.3.3) (2026-10-09)
 
 

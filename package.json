@@ -1,6 +1,6 @@
 {
   "name": "@unabandoned/insert-module-globals",
-  "version": "7.3.3",
+  "version": "7.3.4",
   "files": [
     "CHANGELOG.md",
     "bin",
