@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 
 var insert = require('../');
-var through = require('through2').default;
+var through = require('../through');
 var Writable = require('node:stream').Writable;
 var JSONStream = require('JSONStream');
 
