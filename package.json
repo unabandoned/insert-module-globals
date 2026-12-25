@@ -1,6 +1,6 @@
 {
   "name": "@unabandoned/insert-module-globals",
-  "version": "7.3.4",
+  "version": "7.3.5",
   "files": [
     "bin",
     "index.js",

@@ -2,6 +2,13 @@
 All notable changes to this project will be documented in this file.
 This project adheres to [Semantic Versioning](http://semver.org/).
 
+## [7.3.5](https://github.com/unabandoned/insert-module-globals/compare/insert-module-globals-v7.3.4...insert-module-globals-v7.3.5) (2026-12-25)
+
+
+### Bug Fixes
+
+* make the command line tool start again ([#73](https://github.com/unabandoned/insert-module-globals/issues/73)) ([c36c9c2](https://github.com/unabandoned/insert-module-globals/commit/c36c9c2ec34d7650fab4ef1a1d00ace2276a3f78))
+
 ## [7.3.4](https://github.com/unabandoned/insert-module-globals/compare/insert-module-globals-v7.3.3...insert-module-globals-v7.3.4) (2026-12-19)
 
 
