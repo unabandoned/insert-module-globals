@@ -28,7 +28,7 @@
     "browser-pack": "npm:@unabandoned/browser-pack@6.1.8",
     "buffer": "npm:@unabandoned/buffer@6.0.9",
     "convert-source-map": "2.0.0",
-    "module-deps": "npm:@unabandoned/module-deps@6.2.14"
+    "module-deps": "npm:@unabandoned/module-deps@6.2.15"
   },
   "scripts": {
     "prepare": "git config core.hooksPath .githooks || true",
